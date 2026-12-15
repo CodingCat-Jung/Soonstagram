@@ -1,0 +1,27 @@
+# Environment & Cloud Credentials
+.env
+.env.*
+!.env.example
+*.json
+!composer.json
+!composer.lock
+*.pem
+*.key
+
+# Dependencies, Uploads & Logs
+/vendor/
+/photo/*
+*.log
+
+# Database Dumps & Archives
+*.sql
+!database/schema.sql
+*.bak
+*.zip
+*.tar.gz
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
