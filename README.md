@@ -10,7 +10,7 @@ PHP·MySQL 기반의 소셜 네트워크 웹 애플리케이션으로, 로컬 DB
 
 | 브랜치 | 역할 | 주요 포함 내용 |
 | :--- | :--- | :--- |
-| **`main`** | 프로젝트 종합 안내 및 발표·보고서 아카이브 | `README.md`, 프로젝트 발표 자료 및 보고서 |
+| **`main`** | 프로젝트 종합 안내 | `README.md`, `.gitignore` *(학번·클라우드 설정이 포함된 발표·보고서 원문은 보안상 공개 레포에서 제외)* |
 | **`DB`** | 웹 애플리케이션 소스 코드 및 DB 스키마 | 보안 패치된 PHP 소스(`src/`), DDL 스키마(`database/schema.sql`), ERD, 기능 화면 스크린샷 |
 | **`Cloud`** | 클라우드 인프라 구축 과정 기록 | AWS(EC2/RDS) 및 GCP(Compute Engine/Cloud SQL/GCS/IAM) 구축 스크린샷 |
 
